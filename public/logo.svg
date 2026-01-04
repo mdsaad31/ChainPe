@@ -1,0 +1,27 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="56" fill="#141A22" stroke="url(#gradient)" stroke-width="2"/>
+  
+  <!-- Chain links -->
+  <path d="M40 45 L55 45 C60 45 65 50 65 55 L65 65 C65 70 70 75 75 75 L80 75" 
+        stroke="#14F195" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M80 45 L65 45 C60 45 55 50 55 55 L55 65 C55 70 50 75 45 75 L40 75" 
+        stroke="#8B5CF6" stroke-width="4" stroke-linecap="round" fill="none"/>
+  
+  <!-- Circles at endpoints -->
+  <circle cx="40" cy="45" r="5" fill="#14F195"/>
+  <circle cx="80" cy="75" r="5" fill="#14F195"/>
+  <circle cx="80" cy="45" r="5" fill="#8B5CF6"/>
+  <circle cx="40" cy="75" r="5" fill="#8B5CF6"/>
+  
+  <!-- Center dollar sign -->
+  <text x="60" y="65" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="bold" 
+        fill="white" text-anchor="middle">$</text>
+  
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14F195"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>

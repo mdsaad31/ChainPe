@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-text-primary font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-border rounded-[12px] p-6 transition-all duration-200 ease-out;
+  }
+
+  .card:hover {
+    @apply shadow-card-hover border-primary transform -translate-y-1;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center font-semibold transition-all duration-200 ease-out rounded-[12px] px-6 py-3;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-primary-600 text-background hover:brightness-110 hover:shadow-glow;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-elevated text-text-primary border border-border hover:border-primary hover:text-primary;
+  }
+
+  .btn-outline {
+    @apply bg-transparent border border-primary text-primary hover:bg-primary hover:text-background;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-text-secondary hover:text-text-primary hover:bg-surface-elevated;
+  }
+
+  .btn-danger {
+    @apply text-error hover:bg-error/10;
+  }
+
+  .input {
+    @apply w-full bg-surface border border-border rounded-[12px] px-4 py-3 text-text-primary placeholder:text-text-tertiary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all duration-200;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-tiny font-medium;
+  }
+
+  .badge-success {
+    @apply bg-success/20 text-success;
+  }
+
+  .badge-warning {
+    @apply bg-warning/20 text-warning;
+  }
+
+  .badge-error {
+    @apply bg-error/20 text-error;
+  }
+
+  .badge-primary {
+    @apply bg-primary/20 text-primary;
+  }
+
+  .badge-secondary {
+    @apply bg-secondary/20 text-secondary;
+  }
+
+  .skeleton {
+    @apply bg-gradient-to-r from-surface via-surface-elevated to-surface bg-[length:200%_100%] animate-shimmer rounded;
+  }
+
+  .stat-card {
+    @apply bg-surface-elevated rounded-[12px] p-6 border border-border;
+  }
+
+  .nav-link {
+    @apply text-text-secondary hover:text-text-primary transition-colors duration-200 font-medium;
+  }
+
+  .nav-link-active {
+    @apply text-primary;
+  }
+
+  .toast {
+    @apply fixed z-50 p-4 rounded-[12px] shadow-card-hover bg-surface border-l-4 animate-slide-down;
+  }
+
+  .toast-success {
+    @apply border-l-success;
+  }
+
+  .toast-error {
+    @apply border-l-error;
+  }
+
+  .toast-warning {
+    @apply border-l-warning;
+  }
+
+  .modal-overlay {
+    @apply fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center;
+  }
+
+  .modal-content {
+    @apply bg-surface rounded-[12px] border border-border shadow-card-hover max-w-lg w-full mx-4 animate-fade-in;
+  }
+
+  .timeline-line {
+    @apply absolute left-4 top-8 bottom-0 w-0.5 bg-border;
+  }
+
+  .timeline-dot {
+    @apply w-2.5 h-2.5 rounded-full border-2 border-primary bg-background absolute left-[11px];
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent;
+  }
+
+  .bg-mesh {
+    background-image: 
+      radial-gradient(at 40% 20%, rgba(20, 241, 149, 0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
+      radial-gradient(at 0% 50%, rgba(20, 241, 149, 0.1) 0px, transparent 50%),
+      radial-gradient(at 80% 50%, rgba(139, 92, 246, 0.1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(20, 241, 149, 0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 100%, rgba(139, 92, 246, 0.15) 0px, transparent 50%);
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .number-mono {
+    @apply font-mono tabular-nums;
+  }
+}
+
+/* Custom Wallet Adapter Styles */
+.wallet-adapter-button {
+  background: linear-gradient(to right, #14F195, #14d186) !important;
+  color: #0B0F14 !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  padding: 12px 24px !important;
+  transition: all 0.2s ease-out !important;
+}
+
+.wallet-adapter-button:hover {
+  filter: brightness(1.1) !important;
+  box-shadow: 0 0 20px rgba(20, 241, 149, 0.4) !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background: #151B23 !important;
+  border: 1px solid #2D3748 !important;
+  border-radius: 12px !important;
+}
+
+/* Recharts Customization */
+.recharts-text {
+  @apply fill-text-secondary;
+}
+
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  @apply stroke-border;
+}
